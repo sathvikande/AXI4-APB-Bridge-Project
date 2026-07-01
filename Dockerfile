@@ -17,6 +17,7 @@ RUN apt-get update && apt-get install -y \
 # Yosys (Synthesis), Verilator (Simulation), OpenROAD (P&R), Magic (Layout), Netgen (LVS)
 RUN apt-get update && apt-get install -y \
     yosys \
+    iverilog \
     verilator \
     gtkwave \
     klayout \
