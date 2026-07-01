@@ -1,0 +1,16 @@
+#!/usr/bin/env python3
+import sys, subprocess
+
+def run_task(command):
+    # Run the EDA tool
+    proc = subprocess.run(command, shell=True, capture_output=True, text=True)
+    if proc.returncode != 0:
+        print("Task failed! Engaging Anti-Gravity AI...")
+        # Automatically launch AI agent to fix the error based on skills.md
+        subprocess.run(["aider", "--read", "skills.md", "--message", f"Fix this error: {proc.stderr}"])
+    else:
+        print(proc.stdout)
+
+if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "synth":
+        run_task("yosys -p 'read_verilog sample.v; synth -top top'")

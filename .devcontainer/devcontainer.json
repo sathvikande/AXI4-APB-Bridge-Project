@@ -1,0 +1,10 @@
+{
+  "name": "VLSI-Lab-Distro",
+  "build": { "dockerfile": "../Dockerfile" },
+  "customizations": {
+    "vscode": {
+      "extensions": ["verilog.verilog-hdl-support"]
+    }
+  },
+  "postCreateCommand": "chmod +x /usr/local/bin/flow"
+}
