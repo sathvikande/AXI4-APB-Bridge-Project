@@ -55,7 +55,9 @@ You need to place these two lines inside the initial block of your testbench.
 Verilog
 
 initial begin
+
     // 1. Specify the filename for the dump
+    
     $dumpfile("design.vcd");
     
     // 2. Dump all signals in the module 'tb' and its sub-modules
