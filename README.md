@@ -1,7 +1,3 @@
-This updated `README_EDA_TOOLS.md` provides a comprehensive guide for your current toolset, including synthesis, the Icarus Verilog simulation flow, layout, and editing.
-
----
-
 # EDA Tools Usage Guide (The Golden Stack)
 
 This guide provides the essential commands and workflows for the EDA tools installed in your environment.
@@ -52,8 +48,20 @@ iverilog -g2012 -o sim.out design.v testbench.v
 vvp sim.out
 
 ```
+## (waveform)
+The Required Code
 
+You need to place these two lines inside the initial block of your testbench.
+Verilog
 
+initial begin
+    // 1. Specify the filename for the dump
+    $dumpfile("design.vcd");
+    
+    // 2. Dump all signals in the module 'tb' and its sub-modules
+    // The '0' argument means dump all levels of hierarchy
+    $dumpvars(0, tb); 
+end
 
 ## 3. GTKWave (Waveform Viewer)
 
@@ -138,4 +146,3 @@ write_gds result.gds     # Export layout
 
 
 
-Would you like me to provide a `Makefile` that automates these specific Icarus Verilog and Yosys commands for your project?
