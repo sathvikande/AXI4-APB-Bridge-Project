@@ -1,0 +1,13 @@
+# DESCRIPTION: Verilator output: Timestamp data for --skip-identical.  Delete at will.
+C "-Wall --cc counter.v --exe sim_main.cpp"
+S   7892640  1109071  1782927216    20299339  1598506306           0 "/usr/bin/verilator_bin"
+S       200  1362845  1782928189   808257756  1782928189   808257756 "counter.v"
+T      4341  1459733  1782928288   798253529  1782928288   798253529 "obj_dir/Vcounter.cpp"
+T      2696  1459731  1782928288   798253529  1782928288   798253529 "obj_dir/Vcounter.h"
+T      1771  1459735  1782928288   799253529  1782928288   799253529 "obj_dir/Vcounter.mk"
+T      1789  1459732  1782928288   798253529  1782928288   798253529 "obj_dir/Vcounter__Slow.cpp"
+T       549  1459729  1782928288   798253529  1782928288   798253529 "obj_dir/Vcounter__Syms.cpp"
+T       795  1459730  1782928288   798253529  1782928288   798253529 "obj_dir/Vcounter__Syms.h"
+T       251  1459736  1782928288   799253529  1782928288   799253529 "obj_dir/Vcounter__ver.d"
+T         0        0  1782928288   799253529  1782928288   799253529 "obj_dir/Vcounter__verFiles.dat"
+T      1554  1459734  1782928288   799253529  1782928288   799253529 "obj_dir/Vcounter_classes.mk"
